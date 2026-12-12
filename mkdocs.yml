@@ -1,11 +1,14 @@
 site_name: "BigCommerce Theme Caril - User Guide"
+site_url: https://bc-caril-docs.papathemes.com/
 pages:
 - Home: index.md
 - Install the theme: installation.md
 - Quick Start Guide: quickstart.md
 - Customization: customization.md
 - Help & Support: support.md
-theme: readthedocs
+theme:
+  name: readthedocs
+  custom_dir: overrides
 use_directory_urls: false
 
 extra_css:

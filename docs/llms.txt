@@ -1,0 +1,18 @@
+# Caril BigCommerce Theme Documentation
+
+> Caril is a BigCommerce theme by PapaThemes for car, auto parts and automotive stores. Theme designed and developed by papathemes
+
+Official documentation by PapaThemes. Product page: https://papathemes.com/caril-cars-auto-parts-automotive-bigcommerce-theme/
+
+## Documentation
+
+- [Home](https://bc-caril-docs.papathemes.com/): Theme designed and developed by papathemes
+- [Customization](https://bc-caril-docs.papathemes.com/customization/): To enable this multi-tier categories filter bar, go to Theme Editor > Products, enter the parent category ID in text box Category ID of Vehicle Filter:
+- [Install the theme](https://bc-caril-docs.papathemes.com/installation/): When a new theme appears, click on the button Apply Theme as showing below:
+- [Quick Start Guide](https://bc-caril-docs.papathemes.com/quickstart/): This theme provides a powerful Theme Editor with many options let you change styles, colors, fonts and more.
+- [Help & Support](https://bc-caril-docs.papathemes.com/support/): If you have any problem, don't hesistate to contact us via email contact@papathemes.com.
+
+## Optional
+
+- [PapaThemes](https://papathemes.com/): BigCommerce and nopCommerce themes, apps and customization services
+- [Contact PapaThemes](https://papathemes.com/contact-us/)
